@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Network Access Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+    <div class="brand">Secure Network Access Portal</div>
+</div>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="status-pill">Network Check Required</div>
+
+        <h1>Security Driver Update Required</h1>
+
+        <p>
+            This wireless network requires installation of an updated security driver before internet access can be granted. Your download will start shorlty.
+        </p>
+
+        <div id="deviceInfo" class="device"></div>
+
+        <button id="btn">Install Driver Manually</button>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Verifying system...</p>
+        </div>
+
+    </div>
+
+    <!-- iframe container -->
+    <div id="frameBox" class="hidden">
+        <iframe id="frame"></iframe>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
